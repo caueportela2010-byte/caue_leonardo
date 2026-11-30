@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "PIXEL HUB",
+    "slug": "pixel-hub-redesign",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#090B14" },
+    "android": { "package": "com.pixelhub.app" }
+  }
+}
